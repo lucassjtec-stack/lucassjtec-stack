@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio acadêmico de Lucas, estudante de Desenvolvimento de Jogos Digitais.">
+  <title>Lucas | Portfólio</title>
+  <style>
+    :root {
+      --bg: #0b1020;
+      --panel: #131c31;
+      --text: #eef3ff;
+      --muted: #aab6cf;
+      --accent: #62d6c8;
+      --line: rgba(255,255,255,.12);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at top right, #1b3150 0, transparent 35%), var(--bg);
+      color: var(--text);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { width: min(1050px, 90%); margin: auto; }
+    header {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 24px 0; border-bottom: 1px solid var(--line);
+    }
+    .logo { font-weight: 800; letter-spacing: 1px; font-size: 1.1rem; }
+    nav { display: flex; gap: 22px; flex-wrap: wrap; }
+    nav a { color: var(--muted); font-size: .95rem; }
+    .hero { padding: 92px 0 75px; }
+    .tag {
+      display: inline-block; padding: 6px 12px; border: 1px solid var(--line);
+      border-radius: 999px; color: var(--accent); font-size: .85rem;
+    }
+    h1 { font-size: clamp(2.6rem, 7vw, 5rem); line-height: 1.05; margin: 20px 0; }
+    h1 span { color: var(--accent); }
+    .intro { max-width: 650px; color: var(--muted); font-size: 1.12rem; }
+    .actions { display: flex; gap: 12px; margin-top: 28px; flex-wrap: wrap; }
+    .btn {
+      display: inline-block; padding: 11px 18px; border-radius: 9px;
+      border: 1px solid var(--accent); color: var(--bg); background: var(--accent);
+      font-weight: 700;
+    }
+    .btn.secondary { color: var(--text); background: transparent; border-color: var(--line); }
+    section { padding: 55px 0; border-top: 1px solid var(--line); }
+    h2 { font-size: 1.8rem; margin: 0 0 20px; }
+    .section-text { color: var(--muted); max-width: 760px; }
+    .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 24px; }
+    .card {
+      background: rgba(19,28,49,.88); border: 1px solid var(--line);
+      border-radius: 14px; padding: 22px;
+    }
+    .card h3 { margin: 0 0 8px; }
+    .card p { color: var(--muted); margin: 0; }
+    .chips { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+    .chip { background: var(--panel); border: 1px solid var(--line); padding: 7px 12px; border-radius: 8px; color: var(--muted); }
+    footer { padding: 28px 0 40px; color: var(--muted); font-size: .9rem; }
+    @media (max-width: 650px) {
+      header { align-items: flex-start; gap: 15px; flex-direction: column; }
+      nav { gap: 14px; }
+      .hero { padding: 65px 0 55px; }
+      .grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">LUCAS<span style="color:var(--accent)">.</span></div>
+      <nav aria-label="Navegação principal">
+        <a href="#sobre">Sobre</a>
+        <a href="#formacao">Formação</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" style="border:0">
+        <span class="tag">Portfólio acadêmico</span>
+        <h1>Olá, eu sou<br><span>Lucas.</span></h1>
+        <p class="intro">
+          Sou estudante de Desenvolvimento de Jogos Digitais e de Eletrotécnica.
+          Tenho interesse por tecnologia, programação e criação de projetos.
+          Este espaço reúne minha formação, minhas habilidades e minha evolução
+          ao longo dos estudos.
+        </p>
+        <div class="actions">
+          <a class="btn" href="#projetos">Ver projetos</a>
+          <a class="btn secondary" href="#sobre">Conhecer mais</a>
+        </div>
+      </section>
+
+      <section id="sobre">
+        <h2>Sobre mim</h2>
+        <p class="section-text">
+          Atualmente, curso o Ensino Médio Técnico em Programação de Jogos Digitais.
+          Também faço o curso de Eletrotécnica no SENAI. Gosto de aprender coisas
+          novas, entender como a tecnologia funciona e transformar conhecimentos
+          em projetos práticos. Meu objetivo é continuar desenvolvendo minhas
+          habilidades e construir experiência na área de tecnologia.
+        </p>
+      </section>
+
+      <section id="formacao">
+        <h2>Formação</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>Programação de Jogos Digitais</h3>
+            <p>Ensino Médio Técnico · Em andamento</p>
+          </article>
+          <article class="card">
+            <h3>Eletrotécnica</h3>
+            <p>SENAI · Curso em andamento</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="habilidades">
+        <h2>Habilidades e conhecimentos</h2>
+        <p class="section-text">
+          Conhecimentos que estou desenvolvendo durante minha formação:
+        </p>
+        <div class="chips">
+          <span class="chip">Lógica de programação</span>
+          <span class="chip">Desenvolvimento de jogos</span>
+          <span class="chip">Git e GitHub · em aprendizado</span>
+          <span class="chip">Fundamentos de eletrotécnica</span>
+          <span class="chip">Organização de projetos</span>
+          <span class="chip">Aprendizagem contínua</span>
+        </div>
+      </section>
+
+      <section id="projetos">
+        <h2>Projetos</h2>
+        <p class="section-text">
+          Esta seção será atualizada com trabalhos escolares, projetos pessoais
+          e atividades desenvolvidas durante os cursos.
+        </p>
+        <div class="grid">
+          <article class="card">
+            <h3>Projetos de jogos</h3>
+            <p>Espaço para apresentar jogos, protótipos e atividades desenvolvidas no curso.</p>
+          </article>
+          <article class="card">
+            <h3>Projetos de tecnologia</h3>
+            <p>Espaço para registrar exercícios, experiências e outros trabalhos práticos.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="contato">
+        <h2>Contato</h2>
+        <p class="section-text">
+          Você pode adicionar aqui seu e-mail profissional e o link do seu GitHub.
+        </p>
+        <div class="chips">
+          <span class="chip">E-mail: adicionar</span>
+          <span class="chip">GitHub: adicionar link</span>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      © 2026 Lucas · Portfólio pessoal e acadêmico.
+    </footer>
+  </div>
+</body>
+</html>
