@@ -1,3 +1,15 @@
+<!-- Banner Reativo (SVG animado via capsule-render) -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C5CE7,50:00CEC9,100:0984E3&height=180&section=header&text=Lucas%20%7C%20Portf%C3%B3lio&fontSize=42&fontAlignY=35&desc=Programador%20de%20Jogos%20%7C%20Eletrot%C3%A9cnica%20SENAI&descAlignY=58&descSize=16&fontColor=ffffff&animation=twinkling" alt="Banner animado Lucas" width="100%" />
+</p>
+
+<!-- Typing SVG Reativo -->
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1200&color=00CEC9&center=true&vCenter=true&repeat=true&width=650&lines=Construindo+mundos+e+mecanicas+de+jogo+%F0%9F%8E%AE;Estudante+de+Jogos+Digitais+e+Eletrot%C3%A9cnica+%E2%9A%A1;Transformando+logica+em+inovacao+%F0%9F%9A%80" alt="Typing SVG" />
+  </a>
+</p>
+---
 # 👨‍💻 Lucas | Portfólio
 
 Olá! Seja bem-vindo ao meu portfólio pessoal.
